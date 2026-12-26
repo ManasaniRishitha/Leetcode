@@ -17,6 +17,7 @@
 | ------- |
 | [2262-total-appeal-of-a-string](https://github.com/ManasaniRishitha/Leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ManasaniRishitha/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/ManasaniRishitha/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Greedy
 |  |
 | ------- |
@@ -25,8 +26,17 @@
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ManasaniRishitha/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/ManasaniRishitha/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ManasaniRishitha/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Array
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/ManasaniRishitha/Leetcode/tree/master/3842-toggle-light-bulbs) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/ManasaniRishitha/Leetcode/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
