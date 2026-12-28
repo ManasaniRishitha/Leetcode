@@ -37,6 +37,7 @@
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/ManasaniRishitha/Leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/ManasaniRishitha/Leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Simulation
 |  |
 | ------- |
@@ -46,4 +47,8 @@
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/ManasaniRishitha/Leetcode/tree/master/3894-traffic-signal-color) |
+## Prefix Sum
+|  |
+| ------- |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/ManasaniRishitha/Leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 <!---LeetCode Topics End-->
